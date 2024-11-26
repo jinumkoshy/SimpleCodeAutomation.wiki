@@ -1,4 +1,3 @@
-# GitHub Actions Pipeline: Automated Code Review, Security Review, and Unit Test Creation
 
 ## Overview
 
